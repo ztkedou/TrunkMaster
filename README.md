@@ -1,7 +1,5 @@
-# TrunkMaster — 固定200袋简化版 / Fixed 200 Bags Edition
+# TrunkMaster v1.1.0 — 固定200袋
 
-## 简体中文
-**TrunkMaster K v1.1.0** 已改为固定200袋版本：安装 `K/TrunkMasterK.asi` 到 `mods\` 即可，没有扩展设置菜单、INI或车型规则。详见 `K/README.md`。旧版 V 文件夹保留作历史兼容参考；请勿同时启用 K 与 V。
+简体中文与English说明见发布包内README。K：`mods\TrunkMasterK.asi`（Kerosene原生）；V：`plugins/TrunkMaster-V.asi`（VISE原生）。**二选一安装，不要同时启用。** 两者均固定每车200袋，无菜单、无扩展设置、无INI、无车型规则。仅运行期修改，不改存档。停用前取出超原版容量的袋子并正常保存并备份存档。
 
-## English
-**TrunkMaster K v1.1.0** is now the fixed 200-bag edition: install `K/TrunkMasterK.asi` into `mods\`, with no in-game settings, INI or per-model rules. See `K/README.md`. The V folder remains as legacy compatibility reference; never enable K and V together.
+One package, choose only K (Kerosene) or V (VISE). Both fixed at 200 bags; no menu, settings, INI or per-model rules. Runtime only. Never enable both.
